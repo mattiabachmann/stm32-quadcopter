@@ -4,11 +4,12 @@
 
 ## Overview
 
-Design and development of a custom quadcopter with a custom STM32-based flight controller.
+Design and development of a quadcopter with a custom STM32-based flight controller from scratch.
 
 The project combines mechanical design, embedded programming, sensor integration and control systems, with the long-term goal of implementing stable and autonomous flight.
 
-The quadcopter is being developed collaboratively, with mechanical design in Onshape and embedded system development using STM32 microcontrollers.
+The quadcopter is being developed c[Drone_Hardware.pdf](https://github.com/user-attachments/files/34878417/Drone_Hardware.pdf)
+ollaboratively, with mechanical design in Onshape and embedded system development using STM32 microcontrollers.
 
 ## System Architecture
 
@@ -27,6 +28,7 @@ The planned flight control system consists of:
 ## Development
 
 ### Mechanical Design
+<img width="1706" height="1024" alt="cadv1" src="https://github.com/user-attachments/assets/f09b55d0-3d6b-48f4-bb53-9b77c2b39c9f" />
 
 Collaborative development of the quadcopter's mechanical structure using Onshape, including component placement, assembly and integration of the propulsion and electronic systems.
 
@@ -35,6 +37,9 @@ Collaborative development of the quadcopter's mechanical structure using Onshape
 Development of an STM32-based flight controller, including microcontroller configuration, sensor interfaces and communication with the electronic components.
 
 Electrical schematics are being developed using KiCad.
+[Drone_Hardware.pdf](https://github.com/user-attachments/files/34878422/Drone_Hardware.pdf)
+<img width="1374" height="956" alt="image" src="https://github.com/user-attachments/assets/5c80e064-655e-4ab6-b449-d4953f05abb1" />
+
 
 ### Flight Control
 
