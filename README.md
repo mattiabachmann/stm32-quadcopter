@@ -31,6 +31,8 @@ The planned flight control system consists of:
 
 <img width="1706" height="1024" alt="cadv1" src="https://github.com/user-attachments/assets/f09b55d0-3d6b-48f4-bb53-9b77c2b39c9f" />
 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-11-27 at 11 39 09" src="https://github.com/user-attachments/assets/93153d36-ad3a-4e26-9f5d-c4d05af7b5e7" />
+
 Collaborative development of the quadcopter's mechanical structure using Onshape.
 
 ### Embedded Systems & Electronics
