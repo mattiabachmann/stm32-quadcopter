@@ -27,6 +27,8 @@ The planned flight control system consists of:
 ## Development
 
 ### Mechanical Design
+<img width="1529" height="804" alt="Motor_CAD" src="https://github.com/user-attachments/assets/3828f3e4-2b83-41f0-87f3-5f8ab559c98a" />
+
 <img width="1706" height="1024" alt="cadv1" src="https://github.com/user-attachments/assets/f09b55d0-3d6b-48f4-bb53-9b77c2b39c9f" />
 
 Collaborative development of the quadcopter's mechanical structure using Onshape.
