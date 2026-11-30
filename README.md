@@ -2,6 +2,9 @@
 
 **Independent Project | 2026 – Present | Ongoing**
 
+<img width="1536" height="2048" alt="WhatsApp Image 2026-11-28 at 17 32 29" src="https://github.com/user-attachments/assets/c1465a0d-c14b-42bf-9fb3-b5041c5c7b4f" />
+
+
 ## Overview
 
 Design and development of a quadcopter with a custom STM32-based flight controller from scratch.
