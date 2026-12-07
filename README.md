@@ -30,11 +30,20 @@ The planned flight control system consists of:
 ## Development
 
 ### Mechanical Design
+- Motor and Prop design (Onhape)
 <img width="1529" height="804" alt="Motor_CAD" src="https://github.com/user-attachments/assets/3828f3e4-2b83-41f0-87f3-5f8ab559c98a" />
 
-<img width="1706" height="1024" alt="cadv1" src="https://github.com/user-attachments/assets/f09b55d0-3d6b-48f4-bb53-9b77c2b39c9f" />
+- Drone design and part integration (Onhape)
+<img width="1726" height="968" alt="cadv2" src="https://github.com/user-attachments/assets/e2eabd54-294d-448b-b9e3-401012809a1e" />
 
+- Initial prototype to test parts and wiring
 <img width="1200" height="1600" alt="WhatsApp Image 2026-11-27 at 11 39 09" src="https://github.com/user-attachments/assets/93153d36-ad3a-4e26-9f5d-c4d05af7b5e7" />
+
+- initial PID-Tuning (Yaw Stabilization) with counteracting torques first, motors off to show difference at the end of the video
+
+https://github.com/user-attachments/assets/adc8a3ce-c0a9-4df5-9053-8d0a8b074b78
+
+
 
 Collaborative development of the quadcopter's mechanical structure using Onshape.
 
@@ -56,20 +65,18 @@ The flight control system uses IMU measurements for attitude estimation and clos
 **Ongoing development**
 
 Current focus:
-- Mechanical design and assembly
-- Electronics and wiring
 - STM32 configuration and embedded programming
 - Sensor and actuator integration
+- PID tuning of flight controller
+- Flight testing and stabilization
 
 Planned next steps:
-- Implementation and tuning of flight controllers
-- Flight testing and stabilization
+- inclusion of Barometric pressure sensor and Laser distance sensor (Time of Flight)
 - Exploration of autonomous flight capabilities
 
 ## Technologies
-
 - **Embedded Systems:** STM32, STM32CubeMX, C/C++
-- **Sensors & Communication:** IMU, ExpressLRS, Barometric pressure sensor, Laser distance sensor (Time of Flight)
+- **Sensors & Communication:** IMU, ExpressLRS, 
 - **Actuation:** Brushless motors, ESCs
 - **Mechanical Design:** Onshape
 - **Electronics:** KiCad
